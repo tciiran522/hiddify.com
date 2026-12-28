@@ -27,12 +27,17 @@ headless: true
     <!-- Post Grid Section -->
     <h1>پست‌های اینستاگرام</h1>
     <div class="grid">
+      <a href="https://www.youtube.com/watch?v=arSIA56uYEA" target="_blank" class="post" title="Hiddify protocols made simple 🚗 VLESS, Hysteria2, REALITY, WireGuard… which one to turn on?">
+        <figure markdown="span">
+          <img src="/instagram/img/yt/arSIA56uYEA.webp" alt="Hiddify protocols made simple 🚗 VLESS, Hysteria2, REALITY, WireGuard… which one to turn on?" loading="lazy" decoding="async">
+        </figure>
+      </a>
       <a href="https://www.youtube.com/watch?v=uZhsyrMFBf4" target="_blank" class="post" title="پروتکل‌های هیدیفای به زبان ساده 🚗 VLESS، Hysteria2، REALITY، WireGuard… کدوم رو روشن کنم؟">
         <figure markdown="span">
           <img src="/instagram/img/yt/uZhsyrMFBf4.webp" alt="پروتکل‌های هیدیفای به زبان ساده 🚗 VLESS، Hysteria2، REALITY، WireGuard… کدوم رو روشن کنم؟" loading="lazy" decoding="async">
         </figure>
       </a>
-      <a href="https://www.youtube.com/watch?v=-kQFox1AN6s" target="_blank" class="post" title="OpenVPN in Hiddify Manager 14.5 🛜 From switch-on to connected with the Hiddify app (routers too!)">
+<a href="https://www.youtube.com/watch?v=-kQFox1AN6s" target="_blank" class="post" title="OpenVPN in Hiddify Manager 14.5 🛜 From switch-on to connected with the Hiddify app (routers too!)">
         <figure markdown="span">
           <img src="/instagram/img/yt/-kQFox1AN6s.webp" alt="OpenVPN in Hiddify Manager 14.5 🛜 From switch-on to connected with the Hiddify app (routers too!)" loading="lazy" decoding="async">
         </figure>
