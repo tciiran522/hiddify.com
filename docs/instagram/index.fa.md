@@ -27,12 +27,17 @@ headless: true
     <!-- Post Grid Section -->
     <h1>پست‌های اینستاگرام</h1>
     <div class="grid">
+      <a href="https://www.youtube.com/watch?v=Q33Kq-Szwpg" target="_blank" class="post" title="هیدیفای ۶ اومد 🔥 ۱۱ تغییری که قبل از آپدیت باید بدونی">
+        <figure markdown="span">
+          <img src="/instagram/img/yt/Q33Kq-Szwpg.webp" alt="هیدیفای ۶ اومد 🔥 ۱۱ تغییری که قبل از آپدیت باید بدونی" loading="lazy" decoding="async">
+        </figure>
+      </a>
       <a href="https://www.youtube.com/watch?v=arSIA56uYEA" target="_blank" class="post" title="Hiddify protocols made simple 🚗 VLESS, Hysteria2, REALITY, WireGuard… which one to turn on?">
         <figure markdown="span">
           <img src="/instagram/img/yt/arSIA56uYEA.webp" alt="Hiddify protocols made simple 🚗 VLESS, Hysteria2, REALITY, WireGuard… which one to turn on?" loading="lazy" decoding="async">
         </figure>
       </a>
-      <a href="https://www.youtube.com/watch?v=uZhsyrMFBf4" target="_blank" class="post" title="پروتکل‌های هیدیفای به زبان ساده 🚗 VLESS، Hysteria2، REALITY، WireGuard… کدوم رو روشن کنم؟">
+<a href="https://www.youtube.com/watch?v=uZhsyrMFBf4" target="_blank" class="post" title="پروتکل‌های هیدیفای به زبان ساده 🚗 VLESS، Hysteria2، REALITY، WireGuard… کدوم رو روشن کنم؟">
         <figure markdown="span">
           <img src="/instagram/img/yt/uZhsyrMFBf4.webp" alt="پروتکل‌های هیدیفای به زبان ساده 🚗 VLESS، Hysteria2، REALITY، WireGuard… کدوم رو روشن کنم؟" loading="lazy" decoding="async">
         </figure>
@@ -67,12 +72,12 @@ headless: true
           <img src="/instagram/img/yt/PM1p44tT5S0.webp" alt="فیلترشکن شخصی خودت با یک دستور 🚀 نصب هیدیفای منیجر با داکر، از سرور خالی تا اولین اتصال" loading="lazy" decoding="async">
         </figure>
       </a>
-<a href="https://www.youtube.com/watch?v=QGTfAsosVeo" target="_blank" class="post" title="What&#x27;s new in Hiddify 5 🚀 Every new feature of the Hiddify app, on every device">
+<a href="https://www.youtube.com/watch?v=QGTfAsosVeo" target="_blank" class="post is-earlier" data-old="نسخهٔ پیشین" title="What&#x27;s new in Hiddify 5 🚀 Every new feature of the Hiddify app, on every device">
         <figure markdown="span">
           <img src="/instagram/img/yt/QGTfAsosVeo.webp" alt="What&#x27;s new in Hiddify 5 🚀 Every new feature of the Hiddify app, on every device" loading="lazy" decoding="async">
         </figure>
       </a>
-<a href="https://www.youtube.com/watch?v=sm0dihcOuT8" target="_blank" class="post" title="هیدیفای ۵ چه تغییراتی کرده؟ 🚀 همهٔ قابلیت‌های تازهٔ اپ هیدیفای، روی همهٔ دستگاه‌ها">
+<a href="https://www.youtube.com/watch?v=sm0dihcOuT8" target="_blank" class="post is-earlier" data-old="نسخهٔ پیشین" title="هیدیفای ۵ چه تغییراتی کرده؟ 🚀 همهٔ قابلیت‌های تازهٔ اپ هیدیفای، روی همهٔ دستگاه‌ها">
         <figure markdown="span">
           <img src="/instagram/img/yt/sm0dihcOuT8.webp" alt="هیدیفای ۵ چه تغییراتی کرده؟ 🚀 همهٔ قابلیت‌های تازهٔ اپ هیدیفای، روی همهٔ دستگاه‌ها" loading="lazy" decoding="async">
         </figure>
@@ -117,17 +122,17 @@ headless: true
           <img src="/instagram/img/yt/ocntmajZ_oI.webp" alt="Hiddify on Android TV 📺 Send your link with just your phone camera, no typing with the remote" loading="lazy" decoding="async">
         </figure>
       </a>
-<a href="https://www.youtube.com/watch?v=HOF6NJa55SI" target="_blank" class="post" title="هیدیفای روی تلویزیون اندروید 📺 لینک رو فقط با دوربین گوشی بفرست، بدون تایپ با کنترل">
+<a href="https://www.youtube.com/watch?v=HOF6NJa55SI" target="_blank" class="post is-earlier" data-old="نسخهٔ پیشین" title="هیدیفای روی تلویزیون اندروید 📺 لینک رو فقط با دوربین گوشی بفرست، بدون تایپ با کنترل">
         <figure markdown="span">
           <img src="/instagram/img/yt/HOF6NJa55SI.webp" alt="هیدیفای روی تلویزیون اندروید 📺 لینک رو فقط با دوربین گوشی بفرست، بدون تایپ با کنترل" loading="lazy" decoding="async">
         </figure>
       </a>
-<a href="https://www.youtube.com/watch?v=NGP_uC8edJI" target="_blank" class="post" title="Hiddify 5 full tutorial on every device 📱💻 Android, iPhone, Windows, Mac and Linux">
+<a href="https://www.youtube.com/watch?v=NGP_uC8edJI" target="_blank" class="post is-earlier" data-old="نسخهٔ پیشین" title="Hiddify 5 full tutorial on every device 📱💻 Android, iPhone, Windows, Mac and Linux">
         <figure markdown="span">
           <img src="/instagram/img/yt/NGP_uC8edJI.webp" alt="Hiddify 5 full tutorial on every device 📱💻 Android, iPhone, Windows, Mac and Linux" loading="lazy" decoding="async">
         </figure>
       </a>
-<a href="https://www.youtube.com/watch?v=UsOrJ9wMUMo" target="_blank" class="post" title="آموزش کامل اپ هیدیفای نسخهٔ ۵ روی همهٔ دستگاه‌ها 📱💻 اندروید، آیفون، ویندوز، مک و لینوکس">
+<a href="https://www.youtube.com/watch?v=UsOrJ9wMUMo" target="_blank" class="post is-earlier" data-old="نسخهٔ پیشین" title="آموزش کامل اپ هیدیفای نسخهٔ ۵ روی همهٔ دستگاه‌ها 📱💻 اندروید، آیفون، ویندوز، مک و لینوکس">
         <figure markdown="span">
           <img src="/instagram/img/yt/UsOrJ9wMUMo.webp" alt="آموزش کامل اپ هیدیفای نسخهٔ ۵ روی همهٔ دستگاه‌ها 📱💻 اندروید، آیفون، ویندوز، مک و لینوکس" loading="lazy" decoding="async">
         </figure>
@@ -173,7 +178,7 @@ headless: true
           <img src="/instagram/img/Hiddify Free VPN_Site_Post.png" alt="Post 5">
         </figure>
       </a>
-<a href="https://www.youtube.com/watch?v=Edqx3iI0NpY" target="_blank" class="post" title="آموزش کامل HiddifyCli برای سرورها (ویدئوی اصلی را از لینک بالا ببینید)">
+<a href="https://www.youtube.com/watch?v=Edqx3iI0NpY" target="_blank" class="post is-earlier" data-old="نسخهٔ پیشین" title="آموزش کامل HiddifyCli برای سرورها (ویدئوی اصلی را از لینک بالا ببینید)">
         <figure markdown="span">
           <img src="/instagram/img/yt/Edqx3iI0NpY.webp" alt="آموزش کامل HiddifyCli برای سرورها (ویدئوی اصلی را از لینک بالا ببینید)" loading="lazy" decoding="async">
         </figure>
