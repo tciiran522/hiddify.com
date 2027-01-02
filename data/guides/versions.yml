@@ -1,4 +1,4 @@
 # Latest stable releases; written by tools/versions.py. Used for the 'Earlier version' badges.
 manager: "14.2.0"
-app: "6.4.0"
-checked: "2027-01-01"
+app: "6.5.0"
+checked: "2027-01-02"
