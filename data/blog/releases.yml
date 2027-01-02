@@ -1,9 +1,9 @@
 # Last major version with a blog post, per product; written by tools/blog_draft.py.
 app:
-  date: '2026-11-04'
-  major: 5
-  post: Hiddify-app-v5-is-released
-  tag: v5.5.5
+  date: '2027-01-02'
+  major: 6
+  post: Hiddify-app-v6-is-released
+  tag: v6.5.0
 manager:
   date: '2026-10-18'
   major: 14
